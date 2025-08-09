@@ -1,0 +1,82 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.upper-nav-container{
+    display: flex;
+    padding: 5px 10px;
+    flex-direction: row;
+    width: 100%;
+
+}
+.right-nav{
+    gap: 10px;
+    display: flex;
+    align-items: center;
+    flex-basis: 20%;
+    
+}
+.middle-nav{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    flex-basis: 60%;
+    
+}
+.middle-text{
+    font-size: 30px;
+    font-weight: bold;
+;
+}
+.left-nav{
+    display: flex;
+    justify-content: end;
+    
+    flex-basis: 20%;
+    
+    align-items: center;
+    
+}
+.lower-nav{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.nav-ul{
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    font-size: 18px;
+    font-weight: 100;
+    padding: 20px 0px;
+}
+
+/* END OF NAV */
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    margin-top: 30px;
+}
+.card-container{
+    display: grid;
+    grid-auto-flow: column;
+    border: 1px solid black;
+    grid-template-columns: repeat(8, 1fr);
+    
+}
+.card{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+.image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
